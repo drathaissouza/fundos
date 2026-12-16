@@ -1,2 +1,2 @@
 # fundos
-tamples carroseis automação agente de conteúdo 
+tamplates dos carroseis automação agente de conteúdo 
